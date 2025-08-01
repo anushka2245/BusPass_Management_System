@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/f_styles.css">
+    <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+        <title>Forgot Password</title>
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <h2>Forgot Password</h2>
+            <p class="lead text-center text-secondary">To reset your password, enter the registered e-mail adddress and we 
+                will send you password reset instructions on your e-mail!</p>
+            <form id="forgotPasswordForm" action="forgot_password_process.php" method="post">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br>
+                <button type="submit" name="pwdrst">Reset Password</button>
+            </form>
+        </div>
+         <div class="image-container">
+            <img src="images/Forgot passwordimg.png" alt="Side Image">
+        </div>
+    </div>
+</body>
+</html>

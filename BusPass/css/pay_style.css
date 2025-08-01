@@ -1,0 +1,93 @@
+
+body {
+	margin: 0;
+	padding: 0;
+	
+}
+body:before {
+	content: '';
+	position: fixed;
+	width: 100vw;
+	height: 100vh;
+	background-image: url("https://www.pinelabs.com/img/blog/online-payments_mode-banner.jpg");
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	background-size: cover;
+	font-family: "Muli Regular";
+}
+.blur {
+	background: rgba(14, 14, 14, 0.04);
+	backdrop-filter: blur(6px);
+	height: 100vh;
+	width: 100%;
+}
+.formContent {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 400px;
+	height: 550px;
+	padding: 80px 40px;
+	box-sizing: border-box;
+		 background: rgba(4, 1, 17, 0.04); 
+	box-shadow: -1px 4px 28px 0px rgba(6, 6, 21, 0.75);
+	border-radius: 10px;
+}
+.avatarImg {
+	position: absolute;
+	width: 80px;
+	height: 80px;
+	border-radius: 50%;
+	overflow: hidden;
+	top: calc(-80px/2);
+	left: calc(50% - 40px);
+}
+.formContent h2 {
+	margin: 0;
+	padding: 0 0 20px;
+	color: black;
+	text-align: center;
+	text-transform: uppercase;
+
+}
+.formContent label {
+	margin: 0;
+	padding: 0;
+	font-weight: bold;
+	font-size: 21px;
+	color:black;
+	font-family: serif;
+}
+.formContent input {
+	width: 100%;
+	margin-bottom: 20px;
+}
+.formContent input[type="text"], .formContent input[type="number"]{
+	border: none;
+	border-bottom: 1px solid #fff;
+	background: transparent;
+	outline: none;
+	height: 40px;
+	color:black;
+	font-size: 16px;
+}
+.formContent input[type="submit"] {
+	color: white;
+	font-size: 16px;
+	background: rgb(3, 3, 120);
+	cursor: pointer;
+	border-radius: 10px;
+	border: 1px solid rgb(3, 3, 120);
+	outline: none;
+	margin-top: 5px;
+	padding: 10px 10px 10px 10px;
+}
+.formContent input[type="submit"]:hover {
+	color: rgb(3, 3, 120);
+	background:rgb(6, 6, 222);
+	border: 1px solid rgb(6, 6, 222);
+	color: #fff;
+}
+

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Change Success</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #71b7e6,rgb(31, 31, 178));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        #success-container {
+            text-align: center;
+            padding-top: 4em;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 0.5s ease-in-out;
+            width: 400px;
+            height: 200px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        #success-icon {
+            color: rgb(16, 16, 162);
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        #success-message {
+            color: rgb(16, 16, 162);
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        #redirect-message {
+            color: #333;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div id="success-container">
+        <div id="success-icon">&#10004;</div>
+        <div id="success-message">Password changed successfully!</div>
+        <div id="redirect-message">Redirecting to Login page...</div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            // Simulate a delay before redirecting to the login page
+            setTimeout(function () {
+                window.location.href = "login-page.html";
+            }, 3000); // 3000 milliseconds (3 seconds)
+        });
+    </script>
+</body>
+</html>

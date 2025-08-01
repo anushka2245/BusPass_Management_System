@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="css/style.css">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+    <script>
+
+    </script>
+   </head>
+<body>
+  <div class="container">
+    <div class="title">Registration</div>
+    <div class="content">
+      <form action="Registration.php" method="post">
+        <div class="user-details">
+          <div class="input-box">
+            <span class="details">Full Name</span>
+            <input type="text"name="fname" id="fname" placeholder="Enter your name" required>
+            <small id="nameError" class="errorMsg" style="color:red;"></small>
+          </div>
+          <div class="input-box">
+            <span class="details">Username</span>
+            <input type="text" name="usrname" id="usrnames"  placeholder="Enter your username" required>
+            <small id="usercheck"
+            style="color: red;">
+            **username is missing
+            </small>
+          </div>
+          <div class="input-box">
+            <span class="details">Email</span>
+            <input type="text" name="email" id="email" placeholder="Enter your email" required>
+            <small id="emailvalid"
+              class="form-text text-muted invalid-feedback" style="color: red;">
+              Your email must be a valid email
+            </small>
+          </div>
+          <div class="input-box">
+            <span class="details">Phone Number</span>
+            <input type="text" name="p_number" id="phonenum"  placeholder="Enter your number" required>
+            <small id="phonecheck"
+              class="form-text text-muted invalid-feedback" style="color: red;">
+              Your  must be a valid Phone Number
+            </small>
+          </div>
+          <div class="input-box">
+            <span class="details">Password</span>
+            <input type="text" name="pwd" id="passwrd" placeholder="Enter your password" required>
+            <small id="passwordError" class="errorMsg" style="color: red;"></small><br>
+          </div>
+          <div class="input-box">
+            <span class="details">Confirm Password</span>
+            <input type="text" name="cpwd" id="c_pwd" placeholder="Confirm your password" required>
+            <small id="conpasscheck"
+            style="color: red;">
+            **Password didn't match
+            </small>
+          </div>
+        </div>
+        <div class="button">
+          <input type="submit"  name="submitbtn" value="Register">
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="r_script.js"></script>
+</body>
+</html>
